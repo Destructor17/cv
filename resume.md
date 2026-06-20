@@ -17,7 +17,7 @@ Projects: NDA (Virtual machines)
 - Wrote reusable and configurable cross-platform code targeting desktop, mobile, and web environments, including WebAssembly via wasm-bindgen
 - Configured and optimized complex CI/CD workflows, reducing CD build time by 60%
 
-Key technologies: Rust, C/C++, GitHub Actions, Wasmtime, Tokio, Axum, SeaORM (for PostgreSQL), Tungstenite (for WebSockets), WebRTC, Wry, Winit, Vulkan, GDBStub for Rust
+Key technologies: Rust, C/C++, GitHub Actions, Wasmtime, Tokio, Axum, SeaORM & Cornucopia-rs (for PostgreSQL), Tungstenite (for WebSockets), WebRTC, Wry, Winit, Vulkan, GDBStub for Rust
 
 ### Flutter Developer | Harbros Agency | Oct 2024 – Present
 
@@ -48,6 +48,6 @@ Brest State Technical University (BrGTU) | 2020 — 2024 Engineer-Programmer (So
 
 ## Languages
 
-English: B1
+English: B1+
 
 Russian: Native

@@ -34,9 +34,9 @@ jobs:
 
       - name: Build Resume
         run: |
-          make html pdf
+          make
           mkdir -p pages
-          cp resume.html resume.pdf pages
+          cp *.html *.pdf pages
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

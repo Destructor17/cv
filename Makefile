@@ -1,14 +1,13 @@
-PDF_FILENAME=resume.pdf
-HTML_FILENAME=resume.html
-SOURCE=resume.md
 STYLE=resume.css
 
-all: pdf html
-pdf:
-	pandoc $(SOURCE) -o $(PDF_FILENAME) --pdf-engine=weasyprint --css $(STYLE)
+SRCS = $(wildcard *.md)
+PDFS = $(SRCS:.md=.pdf)
+HTMLS = $(SRCS:.md=.html)
 
-html:
-	pandoc $(SOURCE) -o $(HTML_FILENAME) --standalone --embed-resources --css $(STYLE)
+all: $(PDFS) $(HTMLS)
 
-clean:
-	rm -f $(PDF_FILENAME) $(HTML_FILENAME)
+%.pdf: %.md $(STYLE)
+	pandoc $< -o $@ --pdf-engine=weasyprint --css $(STYLE)
+
+%.html: %.md $(STYLE)
+	pandoc $< -o $@ --standalone --embed-resources --css $(STYLE)
